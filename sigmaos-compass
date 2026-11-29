@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+# sigmaos-compass — SigmaOS MongoDB Compass launcher.
+#
+# Launches MongoDB Compass (or a compatible GUI) for the session,
+# forwarding all arguments. Override via SIGMAOS_COMPASS_APPS.
+set -euo pipefail
+
+usage() {
+    cat <<'USAGE'
+sigmaos-compass — SigmaOS MongoDB Compass launcher
+
+Usage: sigmaos-compass [app-args...]
+
+Candidates: mongodb-compass, compass
+Set SIGMAOS_COMPASS_APPS="app1:app2" to override.
+USAGE
+}
+
+if [[ "${1:-}" == "-h" || "${1:-}" == "--help" ]]; then
+    usage
+    exit 0
+fi
+
+IFS=':' read -ra apps <<< "${SIGMAOS_COMPASS_APPS:-mongodb-compass:compass}"
+for app in "${apps[@]}"; do
+    if command -v "$app" >/dev/null 2>&1; then
+        exec "$app" "$@"
+    fi
+done
+
+echo "[sigmaos-compass] MongoDB Compass not installed" >&2
+exit 1
