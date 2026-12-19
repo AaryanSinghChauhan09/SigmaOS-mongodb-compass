@@ -1,6 +1,6 @@
 ---
 name: sigmaos-mongodb-compass-maintenance
-description: Maintain SigmaOS-mongodb-compass (sigmaos): MongoDB Compass GUI launcher.
+description: "Maintain SigmaOS-mongodb-compass (sigmaos): MongoDB Compass GUI launcher."
 ---
 
 # SigmaOS-mongodb-compass Maintenance & Parity Skill
