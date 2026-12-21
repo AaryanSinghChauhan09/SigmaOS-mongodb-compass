@@ -4,7 +4,7 @@ MongoDB Compass GUI launcher.
 
 ## Overview
 
-`SigmaOS-mongodb-compass` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-mongodb-compass` — MongoDB Compass GUI launcher. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
