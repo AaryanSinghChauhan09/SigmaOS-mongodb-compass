@@ -7,6 +7,17 @@
 - **Tests:** `tests/` present
 - **Provides:** `mongodb_compass_launcher`
 
+## CLI
+
+```
+sigmaos-compass — SigmaOS MongoDB Compass launcher
+
+Usage: sigmaos-compass [app-args...]
+
+Candidates: mongodb-compass, compass
+Set SIGMAOS_COMPASS_APPS="app1:app2" to override.
+```
+
 ## Next milestone
 
 desktop integration
