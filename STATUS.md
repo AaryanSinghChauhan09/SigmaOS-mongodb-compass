@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  mongodb_compass_launcher
+- Provides:  `mongodb_compass_launcher`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
